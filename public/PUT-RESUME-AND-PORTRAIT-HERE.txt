@@ -1,0 +1,7 @@
+Files in this folder are served as-is from the site root.
+
+Add:
+  resume.pdf     → used by the Résumé buttons and bookmark
+  portrait.jpg   → then set portrait: './portrait.jpg' in src/data/content.ts
+
+You can delete this note once they're added.
