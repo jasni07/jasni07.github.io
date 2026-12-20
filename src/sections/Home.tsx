@@ -17,7 +17,7 @@ export default function Home({ onNavigate }: { onNavigate: (id: SectionId) => vo
             {profile.status}
           </p>
           <h1 className="hero-name">
-            Hi, I&rsquo;m <span className="hero-highlight">Jasmine Ni</span>
+            Hi, I&rsquo;m <span className="hero-highlight">Jasmine Ni</span>!
           </h1>
           <p className="hero-role">{profile.role}</p>
           <p className="hero-tagline">{profile.tagline}</p>
@@ -64,7 +64,7 @@ export default function Home({ onNavigate }: { onNavigate: (id: SectionId) => vo
 
       <section className="block">
         <div className="block-head">
-          <h2>What I&rsquo;m into</h2>
+          <h2>What I&rsquo;m interested in</h2>
         </div>
         <div className="grid-3">
           {interests.map((it, i) => {

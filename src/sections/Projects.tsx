@@ -8,7 +8,7 @@ export default function Projects() {
       <SectionHeader
         eyebrow="Projects"
         title="Things I've built"
-        intro="Research, client work and coursework across computer vision, machine learning and data engineering."
+        intro="Across my academic and professional journey, here's what I've been working on."
       />
       <div className="grid-2">
         {projects.map((p) => (

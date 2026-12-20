@@ -5,7 +5,7 @@ import SectionHeader from '../components/ui/SectionHeader';
 export default function Education() {
   return (
     <>
-      <SectionHeader eyebrow="Education" title="Go Blue" />
+      <SectionHeader eyebrow="Education" title="Go Blue!!" />
       <article className="card school-card">
         <span className="school-icon">
           <GraduationCap size={26} aria-hidden="true" />
@@ -19,7 +19,7 @@ export default function Education() {
 
       <div className="grid-2 education-grid">
         <section className="card">
-          <h2 className="card-heading">Relevant coursework</h2>
+          <h2 className="card-heading">Coursework</h2>
           <ul className="course-list">
             {education.coursework.map((c) => (
               <li key={c.code}>

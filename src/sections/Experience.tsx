@@ -8,8 +8,8 @@ export default function Experience() {
     <>
       <SectionHeader
         eyebrow="Experience"
-        title="Where I've worked"
-        intro="Research labs, consulting teams and student organizations."
+        title="Roles I've taken on"
+        intro="A look at the teams I've been part of, the roles I've taken on, and the experiences that have shaped my growth."
       />
       <div className="split">
         <Timeline items={experience} />

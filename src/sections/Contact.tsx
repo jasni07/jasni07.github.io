@@ -15,8 +15,8 @@ export default function Contact() {
     <>
       <SectionHeader
         eyebrow="Contact"
-        title="Let's talk"
-        intro="I'm looking for internships and research opportunities in data science and machine learning. My inbox is open."
+        title="Let's connect"
+        intro="Have something in mind? I'm always excited to meet new people, explore opportunities, and build something meaningful."
       />
       <div className="grid-2">
         {links.map((l) => (

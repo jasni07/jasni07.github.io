@@ -9,7 +9,7 @@ export const profile = {
   domain: 'jasmineni', // shown in the fake address bar only
   tagline:
     'Welcome to my little corner of the internet! Im a student, developer, and creative thinker with a passion for technology. Whether Im working with data, writing code, or picking up a new hobby, Im always looking for something new to learn and create.',
-  location: 'Ann Arbor, MI',
+  location: 'New York, NY',
   status: 'Open to internships & research',
   email: 'jasni@umich.edu',
   github: 'https://github.com/jasni07',
@@ -163,10 +163,10 @@ export const education = {
 };
 
 export const skills = {
-  Languages: ['Python', 'C++'],
+  Languages: ['Python', 'C++', 'SQL' , 'R', 'Java', 'TypeScript', 'MATLAB'],
   'ML & Vision': ['scikit-learn', 'SAM3', 'Detectron2', 'YOLOv8', 'Mask R-CNN'],
   Data: ['Pandas', 'Streamlit', 'Data annotation', 'Model evaluation'],
-  Tools: ['Git', 'Valgrind', 'AddressSanitizer'],
+  Tools: ['Git', 'Valgrind', 'AddressSanitizer', 'FastAPI', 'React', 'REST APIs', 'Linux', 'AWS', 'Tableau', 'Streamlit'],
 };
 
 export const hobbies = ['Musicals & theatre', 'Crocheting', 'Drawing', 'Fashion & makeup'];

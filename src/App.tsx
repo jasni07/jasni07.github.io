@@ -46,7 +46,6 @@ export default function App() {
         </div>
       </BrowserWindow>
       <p className="stage-caption">
-        Built by Jasmine Ni with React &amp; TypeScript
       </p>
     </main>
   );
