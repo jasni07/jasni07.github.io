@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Cherry, Lock, RotateCw } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Lock, RotateCw, Sparkle } from 'lucide-react';
 import { profile } from '../../data/content';
 import type { SectionId } from '../../data/sections';
 
@@ -34,7 +34,7 @@ export default function Toolbar({ current, onBack, onForward, onRefresh, canGoBa
         </span>
       </div>
       <span className="toolbar-badge" title="Made with care">
-        <Cherry size={16} aria-hidden="true" />
+        <Sparkle size={16} aria-hidden="true" />
       </span>
     </div>
   );
