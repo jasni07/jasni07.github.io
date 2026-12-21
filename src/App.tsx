@@ -6,6 +6,7 @@ import Home from './sections/Home';
 import Projects from './sections/Projects';
 import Experience from './sections/Experience';
 import Education from './sections/Education';
+import Life from './sections/Life';
 import Contact from './sections/Contact';
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
     projects: <Projects />,
     experience: <Experience />,
     education: <Education />,
+    life: <Life />,
     contact: <Contact />,
   };
 

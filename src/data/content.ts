@@ -517,4 +517,56 @@ export const skills = {
   Tools: ['Git', 'Valgrind', 'AddressSanitizer', 'FastAPI', 'React', 'REST APIs', 'AWS', 'Tableau', 'Streamlit'],
 };
 
-export const hobbies = ['Musicals & theatre', 'Crocheting', 'Drawing', 'Fashion & makeup'];
+// ── "Beyond Tech" tab ────────────────────────────────────────
+// Photos go in /public (e.g. './friends-1.jpg'). Replace the sample paths and text.
+// Any list you leave empty simply doesn't show.
+export const life = {
+  intro:
+    "Outside of tech, I love exploring new cafés, going to concerts, traveling, gaming, and spending time with my friends. Here's a glimpse into that side of my life.",
+
+  // Slideshow of you and your friends: one entry per photo
+  friends: [
+    { photo: './public/kappas.jpg', title: 'Kappa Phi Lambda', caption: 'My home away from home ♡', meta: 'December 2026' },
+    { photo: './public/banquet.jpg', title: 'Banquet Formal', caption: 'Celebrating with my line and program educators', meta: 'April 2026' },
+    { photo: './public/alphalin.png', title: 'Lineage', caption: 'Dinner with my big and triplets', meta: 'October 2026' },
+    { photo: './public/seniorcitizens.JPG', title: 'Back Home', caption: 'High school graduation with some of my closest friends to this day', meta: 'June 2025' },
+  ],
+
+  // The group those people come from (add more blocks later if you join something else)
+  community: [
+    {
+      name: 'Kappa Phi Lambda Sorority, Inc.',
+      detail: 'Phi Chapter · Alpha Tau Class',
+      roles: ['Fundraising Chair', 'Community Service Chair', 'Banquet Chair'],
+      points: [
+        'Led 6+ fundraising events and helped raise $3,500+ for chapter initiatives',
+        'Coordinated 5+ community service events in partnership with local organizations',
+        'Designed chapter merchandise and organized a nationwide merchandise drive',
+        'Co-leading the planning of our annual formal and senior send-off honoring 15 graduating sisters',
+      ],
+    },
+  ],
+
+  // Favorites: photo is optional. Without one, the tile shows a soft colored icon.
+  // icon options: coffee, ticket, shirt, sparkles, palette, gem, brush, heart
+  favorites: [
+    { title: 'Café hopping', icon: 'coffee', text: 'Slowly making my way through Ann Arbors café scene', photo: './matcha.png' },
+    { title: 'Sewing', icon: 'shirt', text: 'Why buy it when I could (attempt to) make it myself?', photo: './sewing.JPG' },
+    { title: 'Baking', icon: 'sparkles', text: 'Experimenting with recipes, with varying degrees of success', photo: './baking.JPG' },
+    { title: 'Concerts', icon: 'ticket', text: 'Nothing beats hearing my favorite artists live', photo: './keshi.png' },
+  ],
+
+  // Auto-rotating travel slideshow
+  travels: [
+    { photo: './public/newyork.JPG', title: 'New York, USA', caption: 'Playing tourist in my own hometown.', meta: '2026' },
+    { photo: './public/shanghai.png', title: 'Shanghai, China', caption: 'A summer of exploring, studying, and making new memories.', meta: '2026' },
+    { photo: './public/shenzhen.png', title: 'Shenzhen, China', caption: 'Exploring one of China’s most modern cities.', meta: '2025' },
+    { photo: './public/xian.png', title: 'Xi’an, China', caption: 'Exploring centuries of Chinese history and culture.', meta: '2025' },
+  ],
+
+  facts: [
+    'I’ve watched the entirety of My Little Pony three times over.',
+    'I’ve read thousands of chapters of historical romance webcomic slop.',
+    'I’ve spent an unreasonable amount of time on the Rift.',
+  ],
+};

@@ -1,5 +1,5 @@
-import { ArrowUpRight, FileText, Heart, Mail } from 'lucide-react';
-import { hobbies, profile } from '../data/content';
+import { ArrowUpRight, FileText, Mail } from 'lucide-react';
+import { profile } from '../data/content';
 import SectionHeader from '../components/ui/SectionHeader';
 import { GithubIcon, LinkedinIcon } from '../components/icons/BrandIcons';
 
@@ -36,18 +36,6 @@ export default function Contact() {
           </a>
         ))}
       </div>
-      <section className="card offduty">
-        <h2 className="card-heading">
-          <Heart size={18} aria-hidden="true" className="cherry" /> Off duty
-        </h2>
-        <div className="tag-row">
-          {hobbies.map((h) => (
-            <span key={h} className="tag tag-soft">
-              {h}
-            </span>
-          ))}
-        </div>
-      </section>
     </>
   );
 }
