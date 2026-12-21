@@ -526,10 +526,10 @@ export const life = {
 
   // Slideshow of you and your friends: one entry per photo
   friends: [
-    { photo: './public/kappas.jpg', title: 'Kappa Phi Lambda', caption: 'My home away from home ♡', meta: 'December 2026' },
-    { photo: './public/banquet.jpg', title: 'Banquet Formal', caption: 'Celebrating with my line and program educators', meta: 'April 2026' },
-    { photo: './public/alphalin.png', title: 'Lineage', caption: 'Dinner with my big and triplets', meta: 'October 2026' },
-    { photo: './public/seniorcitizens.JPG', title: 'Back Home', caption: 'High school graduation with some of my closest friends to this day', meta: 'June 2025' },
+    { photo: './kappas.jpg', title: 'Kappa Phi Lambda', caption: 'My home away from home ♡', meta: 'December 2026' },
+    { photo: './banquet.jpg', title: 'Banquet Formal', caption: 'Celebrating with my line and program educators', meta: 'April 2026' },
+    { photo: './alphalin.png', title: 'Lineage', caption: 'Dinner with my big and triplets', meta: 'October 2026' },
+    { photo: './seniorcitizens.JPG', title: 'Back Home', caption: 'High school graduation with some of my closest friends to this day', meta: 'June 2025' },
   ],
 
   // The group those people come from (add more blocks later if you join something else)
@@ -558,10 +558,10 @@ export const life = {
 
   // Auto-rotating travel slideshow
   travels: [
-    { photo: './public/newyork.JPG', title: 'New York, USA', caption: 'Playing tourist in my own hometown.', meta: '2026' },
-    { photo: './public/shanghai.png', title: 'Shanghai, China', caption: 'A summer of exploring, studying, and making new memories.', meta: '2026' },
-    { photo: './public/shenzhen.png', title: 'Shenzhen, China', caption: 'Exploring one of China’s most modern cities.', meta: '2025' },
-    { photo: './public/xian.png', title: 'Xi’an, China', caption: 'Exploring centuries of Chinese history and culture.', meta: '2025' },
+    { photo: './newyork.JPG', title: 'New York, USA', caption: 'Playing tourist in my own hometown.', meta: '2026' },
+    { photo: './shanghai.png', title: 'Shanghai, China', caption: 'A summer of exploring, studying, and making new memories.', meta: '2026' },
+    { photo: './shenzhen.png', title: 'Shenzhen, China', caption: 'Exploring one of China’s most modern cities.', meta: '2025' },
+    { photo: './xian.png', title: 'Xi’an, China', caption: 'Exploring centuries of Chinese history and culture.', meta: '2025' },
   ],
 
   facts: [
